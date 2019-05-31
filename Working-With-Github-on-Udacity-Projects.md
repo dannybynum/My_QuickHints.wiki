@@ -3,6 +3,7 @@ Dependencies:
 * Have Git GUI and Bash installed locally
 
 Basic Steps:
+
 (1) Using Web Browser - I navigate to the Udacity project directory on GIT and click the "fork" button.
 
 (2) Then the repository shows up on my git page and I rename it using the "settings" button
