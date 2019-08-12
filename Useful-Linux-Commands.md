@@ -14,3 +14,8 @@ cp -a /mnt/c/users/bynum/documents/udacity/term2/DWB_BasicParticleFilter/. .
 `sudo chown your_username directory`
 
 for example:  if already in directory type sudo chown dbynum .
+
+
+### ROS project, adding executable permissions to all Python files in the specified directory:
+
+find /home/workspace/your/directory -type f -iname "*.py" -exec chmod +x {} \;
