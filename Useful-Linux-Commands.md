@@ -18,4 +18,4 @@ for example:  if already in directory type sudo chown dbynum .
 
 ### ROS project, adding executable permissions to all Python files in the specified directory:
 
-find /home/workspace/your/directory -type f -iname "*.py" -exec chmod +x {} "\";
+find /home/workspace/your/directory -type f -iname "*.py" -exec chmod +x {} "forward-slash";
